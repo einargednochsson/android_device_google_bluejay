@@ -60,3 +60,6 @@ PRODUCT_SOONG_NAMESPACES += \
 # VINTF
 DEVICE_MANIFEST_FILE += \
     $(DEVICE_PATH)/vintf/manifest.xml
+
+# BCR
+$(call inherit-product, vendor/bcr/bcr.mk)
