@@ -63,3 +63,6 @@ DEVICE_MANIFEST_FILE += \
 
 # BCR
 $(call inherit-product, vendor/bcr/bcr.mk)
+
+# Google Camera
+$(call inherit-product-if-exists, vendor/google/camera/config.mk)
