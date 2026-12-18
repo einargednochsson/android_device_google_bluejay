@@ -5,6 +5,8 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+PRODUCT_ENFORCE_ARTIFACT_PATH_REQUIREMENTS := false
+
 # Kernel
 TARGET_LINUX_KERNEL_VERSION := 6.1
 TARGET_KERNEL_DEVICE := bluejay
@@ -60,3 +62,9 @@ PRODUCT_SOONG_NAMESPACES += \
 # VINTF
 DEVICE_MANIFEST_FILE += \
     $(DEVICE_PATH)/vintf/manifest.xml
+
+# BCR
+$(call inherit-product, vendor/bcr/bcr.mk)
+
+# Google Camera
+$(call inherit-product-if-exists, vendor/google/camera/config.mk)
