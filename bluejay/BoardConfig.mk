@@ -31,3 +31,5 @@ BOARD_VENDOR_SEPOLICY_DIRS += \
 include device/google/gs101/wifi/BoardConfig-wifi.mk
 
 include $(VENDOR_PATH)/BoardConfigVendor.mk
+
+TARGET_SYSTEM_PROP :=  device/google/bluejay/system.prop
